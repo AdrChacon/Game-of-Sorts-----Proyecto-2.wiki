@@ -1,0 +1,1 @@
+Aquí diagrama de componentes
