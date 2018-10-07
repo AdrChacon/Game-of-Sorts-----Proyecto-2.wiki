@@ -13,3 +13,4 @@
 >Como jugador quiero poder visualizar un árbol familiar con los nombres de los enemigos.
 
 # Descomposición de historias de usuario
+
