@@ -15,5 +15,8 @@
 7. Control para jugar
 >Como jugador quiero tener un control para manejar al personaje sin usar el teclado.
 
+8. Registro de eventos
+> Como usuario quiero que todos los eventos del juego queden registrados y poder verlos en pantalla para saber las actividades que ocurren en el transcurso de la partida.
+
 # Descomposición de historias de usuario
 
