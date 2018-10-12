@@ -12,5 +12,8 @@
 6. Nombres de enemigos.
 >Como jugador quiero poder visualizar un árbol familiar con los nombres de los enemigos.
 
+7. Control para jugar
+>Como jugador quiero tener un control para manejar al personaje sin usar el teclado.
+
 # Descomposición de historias de usuario
 
